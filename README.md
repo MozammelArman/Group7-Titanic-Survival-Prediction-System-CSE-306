@@ -1,4 +1,4 @@
-🚢 Titanic Survival Prediction
+#🚢 Titanic Survival Prediction #
 
 A machine learning project predicting passenger survival on the RMS Titanic using Exploratory Data Analysis, feature engineering, and a Random Forest Classifier.
 
